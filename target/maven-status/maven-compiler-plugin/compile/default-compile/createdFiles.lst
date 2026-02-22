@@ -1,0 +1,6 @@
+com\mycompany\educationalplatform\ContentModule$Content.class
+com\mycompany\educationalplatform\VideoModule$Video.class
+com\mycompany\educationalplatform\EducationalPlatform.class
+com\mycompany\educationalplatform\ContentModule$ContentType.class
+com\mycompany\educationalplatform\ContentModule.class
+com\mycompany\educationalplatform\VideoModule.class
